@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+lightgbm
+mlflow
+joblib
+fastapi
+uvicorn
+pydantic
+pytest
+requests
+scipy
+shap
